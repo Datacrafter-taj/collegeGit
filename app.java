@@ -1,5 +1,5 @@
  class app{
     public static void main(String[] args) {
-        System.out.println("namste india!");
+        System.out.println("we learning git & github");
     }
  }
